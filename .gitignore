@@ -1,0 +1,38 @@
+# Node modules
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment files (IMPORTANT ⚠️)
+.env
+client/.env
+server/.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build folders
+dist/
+build/
+client/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings (optional)
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Database (optional - if sensitive)
+*.sql
+
+# Coverage
+coverage/
